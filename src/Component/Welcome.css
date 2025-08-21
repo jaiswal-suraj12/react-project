@@ -1,0 +1,54 @@
+.welcome-page {
+  /* height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+   */
+
+   display: flex;
+   justify-content: center;
+  
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 3rem 2rem;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.overlay p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.overlay button {
+  background-color: #61dafb;
+  color: #000;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.overlay button:hover {
+  background-color: #21a1f1;
+}
+.wallpaper{
+    margin: 0;
+    padding: 200px;
+    position: absolute;
+    bottom: left;
+    display: block;
+    
+}
